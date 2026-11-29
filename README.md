@@ -6,8 +6,8 @@
 
 ## 🧠 Overview
 
-This interactive dashboard showcases key business metrics for a growing SaaS startup (such as SalesCode.ai).  
-It visualizes **monthly trends**, **growth KPIs**, and **customer metrics** to help founders track Objectives and Key Results (OKRs) and make data-driven decisions.
+This interactive dashboard showcases key business metrics for a growing SaaS startup.  
+It visualises **monthly trends**, **growth KPIs**, and **customer metrics** to help founders track Objectives and Key Results (OKRs) and make data-driven decisions.
 
 ---
 
