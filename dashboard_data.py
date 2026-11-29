@@ -2,8 +2,7 @@ import pandas as pd
 import numpy as np
 
 # Create dummy monthly data for a startup
-months = pd.date_range('2024-01-01', periods=12, freq='M')
-
+months = pd.date_range('2024-01-01', periods=12, freq='ME')
 data = {
     'Month': months.strftime('%b-%Y'),
     'Revenue': np.random.randint(80000, 150000, 12),
